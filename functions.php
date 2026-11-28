@@ -9,7 +9,8 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'BLUERAVEN_VERSION', '1.0.0' );
+define( 'BLUERAVEN_VERSION', '1.0.1' );
+define( 'BLUERAVEN_GITHUB_REPO', 'nuvied/wp_blueraven_website' );
 
 /**
  * Sets up theme defaults and registers support for WordPress features.
@@ -155,3 +156,9 @@ add_filter( 'excerpt_more', 'blueraven_excerpt_more' );
  * Template tags.
  */
 require get_template_directory() . '/inc/template-tags.php';
+
+/**
+ * GitHub Release auto-updater.
+ */
+require get_template_directory() . '/inc/class-github-updater.php';
+new BlueRaven_GitHub_Updater( BLUERAVEN_GITHUB_REPO );
