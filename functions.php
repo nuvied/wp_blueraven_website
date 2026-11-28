@@ -9,7 +9,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'BLUERAVEN_VERSION', '1.0.2' );
+define( 'BLUERAVEN_VERSION', '1.0.3' );
 define( 'BLUERAVEN_GITHUB_REPO', 'nuvied/wp_blueraven_website' );
 
 /**
@@ -103,9 +103,16 @@ add_action( 'widgets_init', 'blueraven_widgets_init' );
  */
 function blueraven_scripts() {
 	wp_enqueue_style(
+		'blueraven-fonts',
+		'https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Rajdhani:wght@600;700&display=swap',
+		array(),
+		null
+	);
+
+	wp_enqueue_style(
 		'blueraven-style',
 		get_stylesheet_uri(),
-		array(),
+		array( 'blueraven-fonts' ),
 		BLUERAVEN_VERSION
 	);
 
@@ -122,6 +129,16 @@ function blueraven_scripts() {
 		array(),
 		BLUERAVEN_VERSION,
 		true
+	);
+
+	wp_localize_script(
+		'blueraven-main',
+		'blueravenData',
+		array(
+			'assetsUrl'  => trailingslashit( get_template_directory_uri() ) . 'assets/images/',
+			'termsUrl'   => home_url( '/terms/' ),
+			'privacyUrl' => get_privacy_policy_url() ? get_privacy_policy_url() : home_url( '/privacy-policy/' ),
+		)
 	);
 
 	if ( is_singular() && comments_open() && get_option( 'thread_comments' ) ) {
