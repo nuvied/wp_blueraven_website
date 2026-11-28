@@ -166,7 +166,7 @@ if ( ! class_exists( 'BlueRaven_GitHub_Updater' ) ) {
 				'url'          => ! empty( $release->html_url ) ? $release->html_url : 'https://github.com/' . $this->repo,
 				'package'      => $package_url,
 				'requires'     => '6.4',
-				'requires_php' => '8.0',
+				'requires_php' => '7.4',
 			);
 
 			if ( version_compare( $remote_version, $current_ver, '>' ) ) {
