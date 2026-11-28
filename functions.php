@@ -9,7 +9,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'BLUERAVEN_VERSION', '1.0.4' );
+define( 'BLUERAVEN_VERSION', '1.0.5' );
 define( 'BLUERAVEN_GITHUB_REPO', 'nuvied/wp_blueraven_website' );
 
 /**
