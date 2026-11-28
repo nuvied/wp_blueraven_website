@@ -1,0 +1,98 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "settings": {
+    "appearanceTools": true,
+    "useRootPaddingAwareAlignments": true,
+    "layout": {
+      "contentSize": "760px",
+      "wideSize": "1200px"
+    },
+    "color": {
+      "defaultPalette": false,
+      "palette": [
+        {
+          "slug": "raven-dark",
+          "color": "#0b1220",
+          "name": "Raven Dark"
+        },
+        {
+          "slug": "raven-slate",
+          "color": "#162033",
+          "name": "Raven Slate"
+        },
+        {
+          "slug": "raven-blue",
+          "color": "#2563eb",
+          "name": "Raven Blue"
+        },
+        {
+          "slug": "raven-sky",
+          "color": "#38bdf8",
+          "name": "Raven Sky"
+        },
+        {
+          "slug": "surface",
+          "color": "#ffffff",
+          "name": "Surface"
+        },
+        {
+          "slug": "surface-muted",
+          "color": "#f4f7fb",
+          "name": "Surface Muted"
+        },
+        {
+          "slug": "ink",
+          "color": "#0f172a",
+          "name": "Ink"
+        },
+        {
+          "slug": "ink-muted",
+          "color": "#475569",
+          "name": "Ink Muted"
+        }
+      ]
+    },
+    "typography": {
+      "fluid": true,
+      "fontFamilies": [
+        {
+          "fontFamily": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen-Sans, Ubuntu, Cantarell, \"Helvetica Neue\", sans-serif",
+          "slug": "system-sans",
+          "name": "System Sans"
+        },
+        {
+          "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace",
+          "slug": "system-mono",
+          "name": "System Mono"
+        }
+      ]
+    }
+  },
+  "styles": {
+    "color": {
+      "background": "var(--wp--preset--color--surface)",
+      "text": "var(--wp--preset--color--ink)"
+    },
+    "typography": {
+      "fontFamily": "var(--wp--preset--font-family--system-sans)",
+      "lineHeight": "1.65"
+    },
+    "elements": {
+      "link": {
+        "color": {
+          "text": "var(--wp--preset--color--raven-blue)"
+        }
+      },
+      "button": {
+        "color": {
+          "background": "var(--wp--preset--color--raven-blue)",
+          "text": "var(--wp--preset--color--surface)"
+        },
+        "border": {
+          "radius": "6px"
+        }
+      }
+    }
+  }
+}

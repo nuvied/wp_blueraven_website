@@ -1,0 +1,17 @@
+/*
+Theme Name: Blue Raven
+Theme URI: https://example.com/blueraven
+Author: Blue Raven
+Author URI: https://example.com
+Description: A clean, modern, accessible WordPress theme built from scratch with Block Editor support via theme.json.
+Version: 1.0.0
+Requires at least: 6.4
+Tested up to: 6.7
+Requires PHP: 8.0
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: blueraven
+Tags: custom-logo, custom-menu, featured-images, full-width-template, threaded-comments, translation-ready, block-styles, wide-blocks
+*/
+
+/* Main styles are loaded from assets/css/main.css */
