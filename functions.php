@@ -9,7 +9,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'BLUERAVEN_VERSION', '1.0.3' );
+define( 'BLUERAVEN_VERSION', '1.0.4' );
 define( 'BLUERAVEN_GITHUB_REPO', 'nuvied/wp_blueraven_website' );
 
 /**
@@ -179,3 +179,8 @@ require get_template_directory() . '/inc/template-tags.php';
  */
 require get_template_directory() . '/inc/class-github-updater.php';
 new BlueRaven_GitHub_Updater( BLUERAVEN_GITHUB_REPO );
+
+/**
+ * Serve /app-ads.txt and handle ravengamestudio.com redirect.
+ */
+require get_template_directory() . '/inc/app-ads-and-redirects.php';
